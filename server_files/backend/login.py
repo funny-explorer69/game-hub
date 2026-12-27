@@ -5,7 +5,7 @@ import sys
 from pydantic import BaseModel
 
 BASE_DIR = Path(__file__).resolve().parent.parent # basically find the location of serverfiles
-sys.path.append(BASE_DIR) # while running adds the full path from drive to server_files 
+sys.path.insert(0, str(BASE_DIR))# while running adds the full path from drive to server_files 
 app = FastAPI()
 from backend.db import check_user 
 

@@ -80,7 +80,7 @@
             var allow = login_correct(username, password)
             if (allow == 0) {
                 const response = await fetch( // should change here to make it into parameterised one with username and password
-                    "http://127.0.0.1:8000/click",
+                    "/api/click",
                     {
                         method: "POST", // by default its get method
                         headers: {
@@ -94,7 +94,7 @@
                 console.log(data)
             }
             else if (allow == 1) {
-
+                // should cause corresponding popups to appear 
             }
             else if (allow == 2) {
 
